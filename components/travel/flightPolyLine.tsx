@@ -167,22 +167,16 @@ export default function FlightPolyLine({
 
     return positions?.length && (
         <>
-            <Polyline
+            {/* <Polyline
                 positions={positions}
                 pathOptions={glowPathOptions}
-                interactive={false}
-            />
-            <Polyline
-                positions={arrowPos}
-                pathOptions={glowPathOptions}
-                interactive={false}
-            />
+                // interactive={false}
+            /> */}
             <Polyline
                 positions={positions}
                 pathOptions={corePathOptions}
                 eventHandlers={{
                     mouseover: (e) => {
-                        // console.log("Mouse over polyline", f, e.target);
                         setHighlight(true);
                     },
                     mouseout: (e) => {

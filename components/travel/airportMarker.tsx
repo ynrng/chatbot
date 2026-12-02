@@ -19,7 +19,7 @@ export default function AirportMarker({
     return (
         <Marker position={[airport.latitude, airport.longitude]} icon={airportIcon}>
             <Popup>
-                {airport.iata == 'EDI' ? "📍 I'm Here!" : ''}
+                {airport.iata == 'STN' ? "📍 I'm Here!" : ''}
                 <div>{airport.name} ({airport.iata})</div>
             </Popup>
         </Marker>)
