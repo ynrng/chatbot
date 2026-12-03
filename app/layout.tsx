@@ -5,7 +5,7 @@ import { Toaster } from "sonner";
 import { ThemeProvider } from "@/components/custom/theme-provider";
 import { GoogleAnalytics } from '@next/third-parties/google'
 
-// @ts-expect-error Next.js handles global CSS imports at build time.
+
 import "./globals.css";
 
 export const metadata: Metadata = {
